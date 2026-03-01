@@ -113,7 +113,7 @@ function BrandCards() {
           <p className="text">$75 Off + 1 Month free</p>
         </div>
         <button className="visit-btn">
-        <a href={brands.url + gclid} target="_blank" rel="noopener noreferrer">Visit Site</a>
+          <a href={brands.url + gclid} target="_blank" rel="noopener noreferrer">Visit Site</a>
         </button>
       </div>
         </div>
